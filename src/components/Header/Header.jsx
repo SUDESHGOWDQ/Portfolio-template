@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import './Header.css';
 
-const Header = () => {
+const Header = ({ onDownloadPDF }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const scrollToSection = (sectionId) => {
@@ -34,6 +34,7 @@ const Header = () => {
             <li><button onClick={() => scrollToSection('projects')}>Projects</button></li>
             <li><button onClick={() => scrollToSection('skills')}>Skills</button></li>
             <li><button onClick={() => scrollToSection('contact')}>Contact</button></li>
+            <li><button className="download-pdf-btn" onClick={onDownloadPDF}>Download PDF</button></li>
           </ul>
         </nav>
       </div>
